@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header and navigation: the same on every page -->
+  <header>
+    <a class="logo" href="index.html">My Portfolio</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu"><ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <button id="themeBtn">Dark mode</button>
+  </header>
+  <main>
+    <section class="hero card">
+      <div class="avatar" aria-label="Profile photo placeholder">Your photo</div>
+      <div>
+        <h1>Hello, I am <span class="fill">[Your Name]</span></h1>
+        <p>5th-semester Computer Science and Engineering student at Sri Siddhartha School of Engineering, Tumakuru.</p>
+        <p><a class="btn" href="resume.html">View resume</a> <a class="btn alt" href="contact.html">Contact me</a></p>
+      </div>
+    </section>
+    <section class="card reveal">
+      <h2>About me</h2>
+      <p><span class="fill">[Two lines about your interests and the kind of work you want to do]</span></p>
+    </section>
+    <section class="card reveal">
+      <h2>Skills overview</h2>
+      <ul><li><span class="fill">[Programming languages]</span></li><li><span class="fill">[Web technologies]</span></li><li><span class="fill">[Tools]</span></li></ul>
+    </section>
+    <section class="card reveal">
+      <h2>Education</h2>
+      <p>B.E. in CSE, Visvesvaraya Technological University, 2022 scheme.</p>
+    </section>
+  </main>
+  <footer>&copy; <span id="year"></span> <span class="fill">[Your Name]</span>. Web Technology Lab project.</footer>
+  <button id="topBtn" aria-label="Back to top">&uarr;</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

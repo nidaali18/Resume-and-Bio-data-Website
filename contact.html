@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header and navigation: the same on every page -->
+  <header>
+    <a class="logo" href="index.html">My Portfolio</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu"><ul><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul></nav>
+    <button id="themeBtn">Dark mode</button>
+  </header>
+  <main>
+    <div class="title"><h1>Contact</h1></div>
+    <section class="card reveal">
+      <h2>Reach me</h2>
+      <table><tr><th scope="row">Email</th><td><span class="fill">[your.email@example.com]</span></td></tr><tr><th scope="row">Phone</th><td><span class="fill">[Your phone number]</span></td></tr></table>
+    </section>
+    <section class="card reveal">
+      <h2>Send a message</h2>
+      <!-- data-to: REPLACE with your real email address -->
+      <form id="contactForm" data-to="your.email@example.com" novalidate>
+        <label for="name">Name</label><input id="name" type="text"><small></small>
+        <label for="email">Email</label><input id="email" type="email"><small></small>
+        <label for="phone">Phone (10 digits)</label><input id="phone" type="tel" maxlength="10"><small></small>
+        <label for="message">Message</label><textarea id="message" rows="4"></textarea><small></small>
+        <button class="btn" type="submit">Send message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>&copy; <span id="year"></span> <span class="fill">[Your Name]</span>. Web Technology Lab project.</footer>
+  <button id="topBtn" aria-label="Back to top">&uarr;</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

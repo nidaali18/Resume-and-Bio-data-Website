@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bio-data | My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header and navigation: the same on every page -->
+  <header>
+    <a class="logo" href="index.html">My Portfolio</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu"><ul><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html" class="active" aria-current="page">Bio-data</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <button id="themeBtn">Dark mode</button>
+  </header>
+  <main>
+    <div class="title"><h1>Bio-data</h1></div>
+    <section class="card reveal">
+      <h2>Personal details</h2>
+      <table><tr><th scope="row">Full name</th><td><span class="fill">[Your Name]</span></td></tr><tr><th scope="row">Date of birth</th><td><span class="fill">[DD/MM/YYYY]</span></td></tr><tr><th scope="row">Gender</th><td><span class="fill">[Gender]</span></td></tr><tr><th scope="row">Nationality</th><td><span class="fill">[Nationality]</span></td></tr><tr><th scope="row">Languages known</th><td><span class="fill">[Languages]</span></td></tr><tr><th scope="row">Address</th><td><span class="fill">[Your address]</span></td></tr></table>
+    </section>
+    <section class="card reveal">
+      <h2>Educational details</h2>
+      <div class="scroll"><table><tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Score</th></tr><tr><td>B.E. CSE (5th semester)</td><td>Sri Siddhartha School of Engineering, Tumakuru (VTU)</td><td>Pursuing</td><td><span class="fill">[CGPA]</span></td></tr><tr><td>PUC / 12th</td><td><span class="fill">[College, board]</span></td><td><span class="fill">[Year]</span></td><td><span class="fill">[%]</span></td></tr><tr><td>SSLC / 10th</td><td><span class="fill">[School, board]</span></td><td><span class="fill">[Year]</span></td><td><span class="fill">[%]</span></td></tr></table></div>
+    </section>
+    <section class="card reveal">
+      <h2>Hobbies</h2>
+      <ul><li><span class="fill">[Hobby 1]</span></li><li><span class="fill">[Hobby 2]</span></li></ul>
+    </section>
+  </main>
+  <footer>&copy; <span id="year"></span> <span class="fill">[Your Name]</span>. Web Technology Lab project.</footer>
+  <button id="topBtn" aria-label="Back to top">&uarr;</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

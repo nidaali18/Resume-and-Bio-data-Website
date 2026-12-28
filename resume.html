@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header and navigation: the same on every page -->
+  <header>
+    <a class="logo" href="index.html">My Portfolio</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu"><ul><li><a href="index.html">Home</a></li><li><a href="resume.html" class="active" aria-current="page">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <button id="themeBtn">Dark mode</button>
+  </header>
+  <main>
+    <div class="title"><h1>Resume</h1><div><button class="btn" id="printBtn">Print / Save as PDF</button> <button class="btn alt" id="toggleAll">Collapse all</button></div></div>
+    <section class="card reveal">
+      <h2>Career objective</h2>
+      <p>To apply my computer science learning in a role where I can build useful software and keep improving. <span class="fill">[Edit to match your goal]</span></p>
+    </section>
+    <section class="card reveal">
+      <h2>Educational qualifications</h2>
+      <div class="scroll"><table><tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Score</th></tr><tr><td>B.E. CSE (5th semester)</td><td>Sri Siddhartha School of Engineering, Tumakuru (VTU)</td><td>Pursuing</td><td><span class="fill">[CGPA]</span></td></tr><tr><td>PUC / 12th</td><td><span class="fill">[College, board]</span></td><td><span class="fill">[Year]</span></td><td><span class="fill">[%]</span></td></tr><tr><td>SSLC / 10th</td><td><span class="fill">[School, board]</span></td><td><span class="fill">[Year]</span></td><td><span class="fill">[%]</span></td></tr></table></div>
+    </section>
+    <section class="card reveal">
+      <h2>Technical skills</h2>
+      <table><tr><th scope="row">Languages</th><td><span class="fill">[e.g. the ones you know]</span></td></tr><tr><th scope="row">Web</th><td><span class="fill">[Web skills]</span></td></tr><tr><th scope="row">Database</th><td><span class="fill">[Databases]</span></td></tr><tr><th scope="row">Tools</th><td><span class="fill">[Tools]</span></td></tr></table>
+    </section>
+    <section class="card reveal">
+      <h2>Projects</h2>
+      <ul><li><b>Online Student Registration Form</b>: Web Technology Lab project. <span class="fill">[Your one-line description]</span></li><li><b>State Space Problem Solver</b>: AI project. <span class="fill">[Your one-line description]</span></li></ul>
+    </section>
+    <section class="card reveal">
+      <h2>Certifications</h2>
+      <ul><li><span class="fill">[Course, provider, year]</span></li></ul>
+    </section>
+    <section class="card reveal">
+      <h2>Achievements</h2>
+      <ul><li><span class="fill">[Award, competition or event]</span></li></ul>
+    </section>
+    <section class="card reveal">
+      <h2>Personal strengths</h2>
+      <ul><li><span class="fill">[Strength 1]</span></li><li><span class="fill">[Strength 2]</span></li><li><span class="fill">[Strength 3]</span></li></ul>
+    </section>
+  </main>
+  <footer>&copy; <span id="year"></span> <span class="fill">[Your Name]</span>. Web Technology Lab project.</footer>
+  <button id="topBtn" aria-label="Back to top">&uarr;</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
